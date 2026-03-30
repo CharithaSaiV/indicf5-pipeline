@@ -1,0 +1,30 @@
+# Core
+torch==2.4.0+cpu
+torchaudio==2.4.0+cpu
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+# IndicF5 TTS
+f5_tts==0.1.0
+git+https://github.com/ai4bharat/IndicF5.git
+
+# ASR + HuggingFace
+transformers==4.44.0
+huggingface_hub==0.36.2
+accelerate==1.13.0
+safetensors
+
+# Audio
+soundfile
+torchaudio
+pydub
+librosa
+
+# Streamlit UI
+streamlit
+
+# WER scoring
+jiwer
+
+# Misc
+numpy
+python-dotenv

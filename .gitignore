@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+output*.wav
+*.egg-info/
+.venv/
+indicf5_env/
